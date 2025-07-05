@@ -436,13 +436,29 @@ h6 {
 }
 
 .footer .copyright {
-  padding-top: 25px;
-  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  padding-top: 0px;
 }
 
 .footer .credits {
   font-size: 13px;
   padding-top: 5px;
+}
+
+.footer-company-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.designed-by a:hover {
+  color: #aca38b;
+}
+
+@media (max-width: 768px) {
+    .footer-company-link{
+        justify-content: center !important;
+    }
 }
 
 /*--------------------------------------------------------------
