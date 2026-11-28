@@ -13,9 +13,9 @@ A responsive website for **Kenz Branding**, a branding and promotional products 
 
 ## Tech stack
 
-- HTML5, CSS3 and JavaScript
-- Bootstrap 5 and Bootstrap Icons
-- AOS (scroll animations), Swiper (sliders), GLightbox (image lightbox), Isotope (filterable galleries)
+- HTML5, CSS3 and vanilla JavaScript (custom "Ink & Kraft" design system in `assets/css/main.css`)
+- Fraunces + Manrope (Google Fonts), Bootstrap Icons
+- GLightbox for product image galleries; scroll reveals, filtering and menus are hand-written in `assets/js/main.js`
 - Hosting: GitHub Pages with a custom domain
 - Based on a free template by [BootstrapMade](https://bootstrapmade.com/), customised for the client
 

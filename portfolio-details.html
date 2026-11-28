@@ -3,668 +3,347 @@
 
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>KenzBranding</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Kenz Branding</title>
+  <meta name="description" content="Browse Kenz Branding's custom printed packaging: paper cups, bowls, boxes, bags, PET cups and bottles, napkins and business cards.">
+  <meta name="theme-color" content="#0f0e0d">
 
   <!-- Favicons -->
-  <link href="assets/img/Logo/K Logo Black.png" rel="icon">
-  <link href="assets/img/Logo/K Logo Black.png" rel="apple-touch-icon">
+  <link href="/assets/img/Logo/K Logo Black.png" rel="icon">
+  <link href="/assets/img/Logo/K Logo Black.png" rel="apple-touch-icon">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Vendor CSS -->
+  <link href="/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Main CSS -->
+  <link href="/assets/css/main.css" rel="stylesheet">
 </head>
 
-<body class="index-page">
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-      <a href="/" class="logo d-flex align-items-center">
-        <img src="/assets/img/Logo/KBF BG Removed.png" alt="">
-      </a>
-      <nav id="navmenu" class="navmenu">
-        <ul>
-            <li><a href="/#hero" class="active">Home</a></li>
-            <li><a href="/#about">About</a></li>
-            <li><a href="/#portfolio">Portfolio</a></li>
-            <li class="dropdown">
-                <a href="/"><span>Products</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                    <li class="dropdown">
-                        <a href="#"><span>Cups</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                        <ul>
-                            <li><a href="/portfolio-details.html?category=paper-cups">Paper Cup</a></li>
-                            <li><a href="/portfolio-details.html?category=u-cups">U-Shape Cup</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#"><span>Bowls</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                        <ul>
-                            <li><a href="/portfolio-details.html?category=ice-cream-cups">Ice Cream Bowl</a>
-                            </li>
-                            <li><a href="/portfolio-details.html?category=acai-bowls">Acai Bowl</a></li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#"><span>Boxes</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                        <ul>
-                            <li><a href="/portfolio-details.html?category=boxes">Paper Box</a></li>
-                            <li><a href="/portfolio-details.html?category=tissue-box">Tissue & Napkin Box</a>
-                            </li>
-                        </ul>
-                    </li>
-                    <li class="dropdown">
-                        <a href="#"><span>Pet Cups</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                        <ul>
-                            <li><a href="/portfolio-details.html?category=pet-cups">Pet Cup</a></li>
-                            <li><a href="/portfolio-details.html?category=pet-bottles">Pet Bottle</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="/portfolio-details.html?category=cup-holder">Cup Holders</a></li>
-                    <li><a href="/portfolio-details.html?category=bags">Bags </a></li>
-                    <li><a href="/portfolio-details.html?category=business-card">Business Cards </a></li>
-                    <li><a href="/portfolio-details.html?category=napkin">Napkins </a></li>
-                </ul>
-            </li>
-            <li><a href="/#contact">Contact</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-    </nav>
+<body class="products-page-body">
 
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <header id="header" class="header">
+    <div class="container">
+      <a href="/" class="logo" aria-label="Kenz Branding home">
+        <img src="/assets/img/Logo/KBF Light.png" alt="Kenz Branding Factory">
+      </a>
+      <nav id="navmenu" class="navmenu" aria-label="Main">
+        <ul>
+          <li><a href="/#hero">Home</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#portfolio">Portfolio</a></li>
+          <li class="has-mega">
+            <a href="/portfolio-details.html" class="active"><span>Products</span> <i class="bi bi-chevron-down"></i></a>
+            <div class="mega">
+            <div><h6>Cups</h6><ul><li><a href="/portfolio-details.html?category=paper-cups">Paper Cup</a></li><li><a href="/portfolio-details.html?category=u-cups">U-Shape Cup</a></li></ul></div>
+            <div><h6>Bowls</h6><ul><li><a href="/portfolio-details.html?category=ice-cream-cups">Ice Cream Bowl</a></li><li><a href="/portfolio-details.html?category=acai-bowls">Acai Bowl</a></li></ul></div>
+            <div><h6>Boxes</h6><ul><li><a href="/portfolio-details.html?category=boxes">Paper Box</a></li><li><a href="/portfolio-details.html?category=tissue-box">Tissue &amp; Napkin Box</a></li></ul></div>
+            <div><h6>PET</h6><ul><li><a href="/portfolio-details.html?category=pet-cups">Pet Cup</a></li><li><a href="/portfolio-details.html?category=pet-bottles">Pet Bottle</a></li></ul></div>
+            <div><h6>More</h6><ul><li><a href="/portfolio-details.html?category=cup-holder">Cup Holders</a></li><li><a href="/portfolio-details.html?category=bags">Bags</a></li><li><a href="/portfolio-details.html?category=business-card">Business Cards</a></li><li><a href="/portfolio-details.html?category=napkin">Napkins</a></li></ul></div>
+              <a class="mega-feature" href="/portfolio-details.html" style="background-image:url('/assets/img/portfolio/Ice Cream Cups.jpeg')">
+                <span>See the full<br>product range &rarr;</span>
+              </a>
+            </div>
+          </li>
+          <li><a href="/#contact">Contact</a></li>
+          <li class="nav-cta"><a href="https://wa.me/96890153777"><i class="bi bi-whatsapp"></i> Get a quote</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-nav-toggle bi bi-list" aria-label="Toggle menu" aria-expanded="false"></button>
     </div>
   </header>
 
-  <!-- Page Title -->
-  <div class="page-title">
-    <div class="container position-relative">
-      <p id="animated-text" class="animated-tagline">Transforming Brands, Elevating Experiences</h1>
-      <nav class="breadcrumbs">
-        <ol>
-          <li><i class="bi bi-house-door"></i> <a href="/#portfolio">Home</a></li>
-          <li class="current">Products</li>
-        </ol>
-      </nav>
-    </div>
-  </div><!-- End Page Title -->
-  <!-- Portfolio Details Section -->
-  <section id="portfolio-details" class="portfolio-details section">
-
-    <div class="container portfolio-section">
-      <!-- Section Title -->
-      <div class="container section-title mt-5">
-        <h2>Portfolio</h2>
-        <p>OUR PACKAGING SOLUTIONS</p>
-      </div><!-- End Section Title -->
-      <!-- Paper Cups -->
-
-      <div class="category-section">
-        <div id="paper-cups-section" style="display: none;">
-          <h3>4 oz Double Wall Paper Cups</h3>
-          <div class="row">
-            <div class="col-12 col-md-6 col-lg-3 mb-3 portfolio-item isotope-item">
-              <img src="/assets/img/Products/4 Oz Paper Cups (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="Paper Cups">
-            </div>
-
-            <div class="col-12 col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/4 Oz Paper Cups (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/4 Oz Paper Cups (4).jpeg" class="card-img-top mx-auto d-block"
-                alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/4 Oz Paper Cups (5).jpeg" class="card-img-top" alt="Paper Cups">
-            </div>
-          </div>
-
-          <div class="row mt-5">
-            <h3>6 oz Single Wall Paper Cups</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/6 oz.jpeg" class="card-img-top mx-auto d-block" alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/6 oz 2.jpeg" class="card-img-top mx-auto d-block" alt="Paper Cups">
-            </div>
-
-          </div>
-
-          <div class="row mt-5">
-            <h3>8 oz Double Wall Paper Cups</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/8Oz.jpeg" class="card-img-top mx-auto d-block" alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/8OZ Double wall 2.jpeg" class="card-img-top mx-auto d-block"
-                alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/8Oz 2.png" class="card-img-top mx-auto d-block" alt="Paper Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/8OZ Double wall.jpeg" class="card-img-top" alt="Paper Cups">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Ice Cream Bowls -->
-
-      <div class="category-section">
-        <div id="ice-cream-cups-section" style="display: none;">
-          <h3>Ice Cream Bowls</h3>
-          <div class="row">
-            <div class="col-12 col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Ice CReam Cup 1.jpeg" class="card-img-top mx-auto d-block"
-                alt="Ice Cream Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Ice CReam Cup 2.jpeg" class="card-img-top mx-auto d-block"
-                alt="Ice Cream Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Ice CReam Cup 3.jpeg" class="card-img-top mx-auto d-block"
-                alt="Ice Cream Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Ice CReam Cup 4.jpeg" class="card-img-top mx-auto d-block"
-                alt="Ice Cream Cups">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Paper Boxes -->
-
-      <div class="category-section">
-        <div id="boxes-section" style="display: none;">
-          <!-- Pizza Boxes -->
-          <h3>Pizza Boxes</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pizza Box 1.jpeg" class="card-img-top mx-auto d-block" alt="Pizza Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pizza Box 2.jpeg" class="card-img-top mx-auto d-block" alt="Pizza Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pizza Box 3.jpeg" class="card-img-top mx-auto d-block" alt="Pizza Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pizza box 4.jpeg" class="card-img-top mx-auto d-block" alt="Pizza Box">
-            </div>
-          </div>
-
-          <!-- Burger Boxes -->
-          <div class="row mt-5">
-            <h3>Burger Boxes</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Burger Box 1.jpeg" class="card-img-top mx-auto d-block" alt="Burger Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Burger Box 2.jpeg" class="card-img-top mx-auto d-block" alt="Burger Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Burger Box 3.jpeg" class="card-img-top mx-auto d-block" alt="Burger Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Burger Box 4.jpeg" class="card-img-top mx-auto d-block" alt="Burger Cups">
-            </div>
-          </div>
-
-          <!-- Sandwich & Paratha Boxes -->
-          <div class="row mt-5">
-            <h3>Sandwich & Paratha Boxes</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Sandwich Box 2.jpeg" class="card-img-top mx-auto d-block"
-                alt="Sandwich Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Sandwich Box 3.jpeg" class="card-img-top mx-auto d-block"
-                alt="Sandwich Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paratha Box 2.jpeg" class="card-img-top mx-auto d-block" alt="paratha Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paratha Box.jpeg" class="card-img-top mx-auto d-block" alt="Paratha Cups">
-            </div>
-          </div>
-
-          <!-- Club Boxes -->
-          <div class="row mt-5">
-            <h3>Club Boxes</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Club Box 1.jpeg" class="card-img-top mx-auto d-block" alt="Club Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Club Box 2.jpeg" class="card-img-top mx-auto d-block" alt="Club Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Club Box 3.jpeg" class="card-img-top mx-auto d-block" alt="Club Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Club Box 4.jpeg" class="card-img-top mx-auto d-block" alt="Club Cups">
-            </div>
-          </div>
-
-          <!-- Fried Boxes -->
-          <div class="row mt-5">
-            <h3>Fried Boxes</h3>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box (1).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box (2).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box (3).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box 4 (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Fried Cups">
-            </div>
-        </div>
-        <div class="row mt-3">
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box 4 (2).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box 4 (3).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box 4 (4).jpeg" class="card-img-top mx-auto d-block" alt="Fried Box">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/fried box 5.jpeg" class="card-img-top mx-auto d-block" alt="Fried Cups">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Paper Bags -->
-
-      <div class="category-section">
-        <div id="bags-section" style="display: none;">
-          <!-- Paper Bags -->
-          <h3>Paper Bags</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paper bag 5 (1).jpeg" class="card-img-top mx-auto d-block" alt="Paper Bag">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paper bag 5 (2).jpeg" class="card-img-top mx-auto d-block" alt="Paper Bag">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paper bag 5 (3).jpeg" class="card-img-top mx-auto d-block" alt="Paper Bag">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Paper bag 5 (4).jpeg" class="card-img-top mx-auto d-block" alt="Paper Bag">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Cup Holders -->
-
-      <div class="category-section">
-        <div id="cup-holder-section" style="display: none;">
-          <!-- Cup Holder -->
-          <h3>Cup Holders</h3>
-          <div class="row ">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Cup Holder 1 (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Cup Holder">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Cup Holder (2).jpeg" class="card-img-top mx-auto d-block" alt="Cup Holder">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Cup Holder (3).jpeg" class="card-img-top mx-auto d-block" alt="Cup Holder">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Cup Holder (4).jpeg" class="card-img-top mx-auto d-block" alt="Cup Holder">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Acai Bowls -->
-
-      <div class="category-section">
-        <div id="acai-bowls-section" style="display: none;">
-          <h3>Acai Bowls</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Acai bowl 3.jpeg" class="card-img-top mx-auto d-block" alt="Acai Bowls">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Acai bowl 2.jpeg" class="card-img-top mx-auto d-block" alt="Acai Bowls">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Acai bowl 1.jpeg" class="card-img-top mx-auto d-block" alt="Acai Bowls">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- U Shape Cups -->
-
-      <div class="category-section">
-        <div id="u-cups-section" style="display: none;">
-          <h3>U Shape Cups</h3>
-          <div class="row ">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/U shape cup (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="U Shape Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/U shape cup (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="U Shape Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/U shape cup (4).jpeg" class="card-img-top mx-auto d-block"
-                alt="U Shape Cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/U shape cup 1 (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="U Shape Cups">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pet Bottles -->
-
-      <div class="category-section">
-        <div id="pet-bottles-section" style="display: none;">
-          <h3>Pet Bottles</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet Bottles 1 (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Pet Bottles">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet Bottles 1 (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="Pet Bottles">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet Bottles 1 (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="Pet Bottles">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet Bottles 1 (4).jpeg" class="card-img-top mx-auto d-block"
-                alt="Pet Bottles">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pet Cups -->
-
-      <div class="category-section">
-        <div id="pet-cups-section" style="display: none;">
-          <h3>Pet Cups</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet cups (3).jpeg" class="card-img-top mx-auto d-block" alt="Pet cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet cups (1).jpeg" class="card-img-top mx-auto d-block" alt="Pet cups">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Pet cups (2).jpeg" class="card-img-top mx-auto d-block" alt="Pet cups">
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- Tissue & Napkin Boxes -->
-
-      <div class="category-section">
-        <div id="tissue-box-section" style="display: none;">
-          <h3>Tissue & Napkin Boxes</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Tissue box (5).jpeg" class="card-img-top mx-auto d-block"
-                alt="Tissue & Napkin Boxes">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Tissue box (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="Tissue & Napkin Boxes">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Tissue box (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="Tissue & Napkin Boxes">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3portfolio-item">
-              <img src="/assets/img/Products/Tissue box (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Tissue & Napkin Boxes">
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Business Cards -->
-
-      <div class="category-section">
-        <div id="business-card-section" style="display: none;">
-          <h3>Business Card</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3portfolio-item">
-              <img src="/assets/img/Products/Business Card 5.jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-        </div>
-        <div class="row mt-3">
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card 6.jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card 7.jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/business card (4).jpeg" class="card-img-top mx-auto d-block"
-                alt="Business Cards">
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- Napkin -->
-
-      <div class="category-section">
-        <div id="napkin-section" style="display: none;">
-          <h3>Napkins</h3>
-          <div class="row">
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Napkin (1).jpeg" class="card-img-top mx-auto d-block"
-                alt="Napkins">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Napkin (2).jpeg" class="card-img-top mx-auto d-block"
-                alt="Napkins">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3 portfolio-item">
-              <img src="/assets/img/Products/Napkin (3).jpeg" class="card-img-top mx-auto d-block"
-                alt="Napkins">
-            </div>
-
-            <div class="col-md-6 col-lg-3 mb-3portfolio-item">
-              <img src="/assets/img/Products/Napkin (5).jpeg" class="card-img-top mx-auto d-block"
-                alt="Napkins">
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section><!-- /portfolio Details Section -->
-
-  <footer id="footer" class="footer dark-background">
-    <div class="container">
-      <h3 class="sitename" style="font-family: 'Times New Roman', Times, serif;">KENZ BRANDING</h3>
-      <p>" Your trusted partner in high-quality custom packaging solutions. we help your brand stand out! "</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://wa.me/96890153777"><i class="bi bi-whatsapp"></i></a>
-        <a href="https://www.instagram.com/kenz_brandingfactory/"><i class="bi bi-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/shoukath-ali-22425a196/?originalSubdomain=om"><i
-            class="bi bi-linkedin"></i></a>
-        <a href="mailto:info@kenzbranding.in"><i class="bi bi-envelope"></i></a>
-      </div>
+  <main>
+    <section class="page-hero grain">
       <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename" style="font-family: 'Times New Roman', Times, serif">KENZ
-            BRANDING</strong> <span>All Rights Reserved</span>
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="sep">/</span><a href="/#portfolio">Portfolio</a><span class="sep">/</span><span>Products</span></nav>
+        <h1 id="page-title">Our packaging <em>solutions</em></h1>
+        <p>Transforming brands, elevating experiences. Tap any image to view it full size.</p>
+      </div>
+    </section>
+
+    <div class="chips-bar">
+      <div class="container">
+        <nav class="chips" aria-label="Product categories">
+          <a href="/portfolio-details.html" data-cat="">All products</a>
+          <a href="/portfolio-details.html?category=paper-cups" data-cat="paper-cups">Paper Cups</a>
+          <a href="/portfolio-details.html?category=u-cups" data-cat="u-cups">U-Shape Cups</a>
+          <a href="/portfolio-details.html?category=ice-cream-cups" data-cat="ice-cream-cups">Ice Cream Bowls</a>
+          <a href="/portfolio-details.html?category=acai-bowls" data-cat="acai-bowls">Acai Bowls</a>
+          <a href="/portfolio-details.html?category=boxes" data-cat="boxes">Paper Boxes</a>
+          <a href="/portfolio-details.html?category=tissue-box" data-cat="tissue-box">Tissue &amp; Napkin Boxes</a>
+          <a href="/portfolio-details.html?category=pet-cups" data-cat="pet-cups">PET Cups</a>
+          <a href="/portfolio-details.html?category=pet-bottles" data-cat="pet-bottles">PET Bottles</a>
+          <a href="/portfolio-details.html?category=cup-holder" data-cat="cup-holder">Cup Holders</a>
+          <a href="/portfolio-details.html?category=bags" data-cat="bags">Paper Bags</a>
+          <a href="/portfolio-details.html?category=business-card" data-cat="business-card">Business Cards</a>
+          <a href="/portfolio-details.html?category=napkin" data-cat="napkin">Napkins</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="products-page">
+      <div class="container">
+      <div class="cat-block" id="paper-cups-section" data-title="Paper &lt;em&gt;Cups&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Paper <em>Cups</em></h2>
+          <p>Single and double wall cups, printed edge to edge with your brand.</p>
         </div>
-        <div class="credits">
-          Template by <a href="https://bootstrapmade.com/" target="_blank">BootstrapMade</a>
+          <h3 class="sub-title">4 oz Double Wall Paper Cups</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/4 Oz Paper Cups (3).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="paper-cups" data-title="4 oz Double Wall Paper Cups"><img src="/assets/img/Products/4 Oz Paper Cups (3).jpeg" alt="4 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/4 Oz Paper Cups (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="paper-cups" data-title="4 oz Double Wall Paper Cups"><img src="/assets/img/Products/4 Oz Paper Cups (2).jpeg" alt="4 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/4 Oz Paper Cups (4).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="paper-cups" data-title="4 oz Double Wall Paper Cups"><img src="/assets/img/Products/4 Oz Paper Cups (4).jpeg" alt="4 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/4 Oz Paper Cups (5).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="paper-cups" data-title="4 oz Double Wall Paper Cups"><img src="/assets/img/Products/4 Oz Paper Cups (5).jpeg" alt="4 oz Double Wall Paper Cups" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">6 oz Single Wall Paper Cups</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/6 oz.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="paper-cups" data-title="6 oz Single Wall Paper Cups"><img src="/assets/img/Products/6 oz.jpeg" alt="6 oz Single Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/6 oz 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="paper-cups" data-title="6 oz Single Wall Paper Cups"><img src="/assets/img/Products/6 oz 2.jpeg" alt="6 oz Single Wall Paper Cups" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">8 oz Double Wall Paper Cups</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/8Oz.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="paper-cups" data-title="8 oz Double Wall Paper Cups"><img src="/assets/img/Products/8Oz.jpeg" alt="8 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/8OZ Double wall 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="paper-cups" data-title="8 oz Double Wall Paper Cups"><img src="/assets/img/Products/8OZ Double wall 2.jpeg" alt="8 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/8Oz 2.png" class="glightbox reveal-img" style="--d:0.14s" data-gallery="paper-cups" data-title="8 oz Double Wall Paper Cups"><img src="/assets/img/Products/8Oz 2.png" alt="8 oz Double Wall Paper Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/8OZ Double wall.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="paper-cups" data-title="8 oz Double Wall Paper Cups"><img src="/assets/img/Products/8OZ Double wall.jpeg" alt="8 oz Double Wall Paper Cups" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="u-cups-section" data-title="U-Shape &lt;em&gt;Cups&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>U-Shape <em>Cups</em></h2>
+          <p>Ergonomic, stylish and practical, made for iced drinks and shakes.</p>
         </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/U shape cup (3).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="u-cups" data-title="U Shape Cups"><img src="/assets/img/Products/U shape cup (3).jpeg" alt="U Shape Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/U shape cup (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="u-cups" data-title="U Shape Cups"><img src="/assets/img/Products/U shape cup (2).jpeg" alt="U Shape Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/U shape cup (4).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="u-cups" data-title="U Shape Cups"><img src="/assets/img/Products/U shape cup (4).jpeg" alt="U Shape Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/U shape cup 1 (1).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="u-cups" data-title="U Shape Cups"><img src="/assets/img/Products/U shape cup 1 (1).jpeg" alt="U Shape Cups" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="ice-cream-cups-section" data-title="Ice Cream &lt;em&gt;Bowls&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Ice Cream <em>Bowls</em></h2>
+          <p>Scoop up joy with stylish, sturdy bowls in your colours.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Ice CReam Cup 1.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="ice-cream-cups" data-title="Ice Cream Bowls"><img src="/assets/img/Products/Ice CReam Cup 1.jpeg" alt="Ice Cream Bowls" loading="lazy"></a>
+            <a href="/assets/img/Products/Ice CReam Cup 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="ice-cream-cups" data-title="Ice Cream Bowls"><img src="/assets/img/Products/Ice CReam Cup 2.jpeg" alt="Ice Cream Bowls" loading="lazy"></a>
+            <a href="/assets/img/Products/Ice CReam Cup 3.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="ice-cream-cups" data-title="Ice Cream Bowls"><img src="/assets/img/Products/Ice CReam Cup 3.jpeg" alt="Ice Cream Bowls" loading="lazy"></a>
+            <a href="/assets/img/Products/Ice CReam Cup 4.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="ice-cream-cups" data-title="Ice Cream Bowls"><img src="/assets/img/Products/Ice CReam Cup 4.jpeg" alt="Ice Cream Bowls" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="acai-bowls-section" data-title="Acai &lt;em&gt;Bowls&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Acai <em>Bowls</em></h2>
+          <p>Scoop, savour and enjoy, in bowls that show off what&#x27;s inside.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Acai bowl 3.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="acai-bowls" data-title="Acai Bowls"><img src="/assets/img/Products/Acai bowl 3.jpeg" alt="Acai Bowls" loading="lazy"></a>
+            <a href="/assets/img/Products/Acai bowl 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="acai-bowls" data-title="Acai Bowls"><img src="/assets/img/Products/Acai bowl 2.jpeg" alt="Acai Bowls" loading="lazy"></a>
+            <a href="/assets/img/Products/Acai bowl 1.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="acai-bowls" data-title="Acai Bowls"><img src="/assets/img/Products/Acai bowl 1.jpeg" alt="Acai Bowls" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="boxes-section" data-title="Paper &lt;em&gt;Boxes&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Paper <em>Boxes</em></h2>
+          <p>Pizza, burger, sandwich, club and fried boxes. Pack with confidence.</p>
+        </div>
+          <h3 class="sub-title">Pizza Boxes</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/Pizza Box 1.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Pizza Boxes"><img src="/assets/img/Products/Pizza Box 1.jpeg" alt="Pizza Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Pizza Box 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Pizza Boxes"><img src="/assets/img/Products/Pizza Box 2.jpeg" alt="Pizza Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Pizza Box 3.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Pizza Boxes"><img src="/assets/img/Products/Pizza Box 3.jpeg" alt="Pizza Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Pizza box 4.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Pizza Boxes"><img src="/assets/img/Products/Pizza box 4.jpeg" alt="Pizza Boxes" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">Burger Boxes</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/Burger Box 1.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Burger Boxes"><img src="/assets/img/Products/Burger Box 1.jpeg" alt="Burger Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Burger Box 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Burger Boxes"><img src="/assets/img/Products/Burger Box 2.jpeg" alt="Burger Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Burger Box 3.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Burger Boxes"><img src="/assets/img/Products/Burger Box 3.jpeg" alt="Burger Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Burger Box 4.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Burger Boxes"><img src="/assets/img/Products/Burger Box 4.jpeg" alt="Burger Boxes" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">Sandwich &amp; Paratha Boxes</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/Sandwich Box 2.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Sandwich &amp; Paratha Boxes"><img src="/assets/img/Products/Sandwich Box 2.jpeg" alt="Sandwich &amp; Paratha Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Sandwich Box 3.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Sandwich &amp; Paratha Boxes"><img src="/assets/img/Products/Sandwich Box 3.jpeg" alt="Sandwich &amp; Paratha Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Paratha Box 2.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Sandwich &amp; Paratha Boxes"><img src="/assets/img/Products/Paratha Box 2.jpeg" alt="Sandwich &amp; Paratha Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Paratha Box.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Sandwich &amp; Paratha Boxes"><img src="/assets/img/Products/Paratha Box.jpeg" alt="Sandwich &amp; Paratha Boxes" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">Club Boxes</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/Club Box 1.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Club Boxes"><img src="/assets/img/Products/Club Box 1.jpeg" alt="Club Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Club Box 2.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Club Boxes"><img src="/assets/img/Products/Club Box 2.jpeg" alt="Club Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Club Box 3.jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Club Boxes"><img src="/assets/img/Products/Club Box 3.jpeg" alt="Club Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Club Box 4.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Club Boxes"><img src="/assets/img/Products/Club Box 4.jpeg" alt="Club Boxes" loading="lazy"></a>
+          </div>
+          <h3 class="sub-title">Fried Boxes</h3>
+          <div class="gallery">
+            <a href="/assets/img/Products/fried box (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box (1).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box (2).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box (3).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box 4 (1).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box 4 (1).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box 4 (2).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box 4 (2).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box 4 (3).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box 4 (3).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box 4 (4).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box 4 (4).jpeg" alt="Fried Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/fried box 5.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="boxes" data-title="Fried Boxes"><img src="/assets/img/Products/fried box 5.jpeg" alt="Fried Boxes" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="tissue-box-section" data-title="Tissue &amp;amp; Napkin &lt;em&gt;Boxes&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Tissue &amp; Napkin <em>Boxes</em></h2>
+          <p>Add a touch of elegance to every table.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Tissue box (5).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="tissue-box" data-title="Tissue &amp; Napkin Boxes"><img src="/assets/img/Products/Tissue box (5).jpeg" alt="Tissue &amp; Napkin Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Tissue box (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="tissue-box" data-title="Tissue &amp; Napkin Boxes"><img src="/assets/img/Products/Tissue box (2).jpeg" alt="Tissue &amp; Napkin Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Tissue box (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="tissue-box" data-title="Tissue &amp; Napkin Boxes"><img src="/assets/img/Products/Tissue box (3).jpeg" alt="Tissue &amp; Napkin Boxes" loading="lazy"></a>
+            <a href="/assets/img/Products/Tissue box (1).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="tissue-box" data-title="Tissue &amp; Napkin Boxes"><img src="/assets/img/Products/Tissue box (1).jpeg" alt="Tissue &amp; Napkin Boxes" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="pet-cups-section" data-title="PET &lt;em&gt;Cups&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>PET <em>Cups</em></h2>
+          <p>Crystal-clear cups that showcase your drinks with confidence.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Pet cups (3).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="pet-cups" data-title="Pet Cups"><img src="/assets/img/Products/Pet cups (3).jpeg" alt="Pet Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/Pet cups (1).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="pet-cups" data-title="Pet Cups"><img src="/assets/img/Products/Pet cups (1).jpeg" alt="Pet Cups" loading="lazy"></a>
+            <a href="/assets/img/Products/Pet cups (2).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="pet-cups" data-title="Pet Cups"><img src="/assets/img/Products/Pet cups (2).jpeg" alt="Pet Cups" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="pet-bottles-section" data-title="PET &lt;em&gt;Bottles&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>PET <em>Bottles</em></h2>
+          <p>Branded bottles that keep customers refreshed on the go.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Pet Bottles 1 (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="pet-bottles" data-title="Pet Bottles"><img src="/assets/img/Products/Pet Bottles 1 (1).jpeg" alt="Pet Bottles" loading="lazy"></a>
+            <a href="/assets/img/Products/Pet Bottles 1 (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="pet-bottles" data-title="Pet Bottles"><img src="/assets/img/Products/Pet Bottles 1 (2).jpeg" alt="Pet Bottles" loading="lazy"></a>
+            <a href="/assets/img/Products/Pet Bottles 1 (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="pet-bottles" data-title="Pet Bottles"><img src="/assets/img/Products/Pet Bottles 1 (3).jpeg" alt="Pet Bottles" loading="lazy"></a>
+            <a href="/assets/img/Products/Pet Bottles 1 (4).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="pet-bottles" data-title="Pet Bottles"><img src="/assets/img/Products/Pet Bottles 1 (4).jpeg" alt="Pet Bottles" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="cup-holder-section" data-title="Cup &lt;em&gt;Holders&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Cup <em>Holders</em></h2>
+          <p>Carry with ease. No spills, no hassle.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Cup Holder 1 (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="cup-holder" data-title="Cup Holders"><img src="/assets/img/Products/Cup Holder 1 (1).jpeg" alt="Cup Holders" loading="lazy"></a>
+            <a href="/assets/img/Products/Cup Holder (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="cup-holder" data-title="Cup Holders"><img src="/assets/img/Products/Cup Holder (2).jpeg" alt="Cup Holders" loading="lazy"></a>
+            <a href="/assets/img/Products/Cup Holder (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="cup-holder" data-title="Cup Holders"><img src="/assets/img/Products/Cup Holder (3).jpeg" alt="Cup Holders" loading="lazy"></a>
+            <a href="/assets/img/Products/Cup Holder (4).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="cup-holder" data-title="Cup Holders"><img src="/assets/img/Products/Cup Holder (4).jpeg" alt="Cup Holders" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="bags-section" data-title="Paper &lt;em&gt;Bags&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Paper <em>Bags</em></h2>
+          <p>Carry your brand in style. It&#x27;s more than just a bag.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Paper bag 5 (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="bags" data-title="Paper Bags"><img src="/assets/img/Products/Paper bag 5 (1).jpeg" alt="Paper Bags" loading="lazy"></a>
+            <a href="/assets/img/Products/Paper bag 5 (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="bags" data-title="Paper Bags"><img src="/assets/img/Products/Paper bag 5 (2).jpeg" alt="Paper Bags" loading="lazy"></a>
+            <a href="/assets/img/Products/Paper bag 5 (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="bags" data-title="Paper Bags"><img src="/assets/img/Products/Paper bag 5 (3).jpeg" alt="Paper Bags" loading="lazy"></a>
+            <a href="/assets/img/Products/Paper bag 5 (4).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="bags" data-title="Paper Bags"><img src="/assets/img/Products/Paper bag 5 (4).jpeg" alt="Paper Bags" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="business-card-section" data-title="Business &lt;em&gt;Cards&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Business <em>Cards</em></h2>
+          <p>Leave your mark with premium business cards.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/business card (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card (1).jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/business card (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card (2).jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/business card (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card (3).jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/Business Card 5.jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/Business Card 5.jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/business card 6.jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card 6.jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/business card 7.jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card 7.jpeg" alt="Business Cards" loading="lazy"></a>
+            <a href="/assets/img/Products/business card (4).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="business-card" data-title="Business Cards"><img src="/assets/img/Products/business card (4).jpeg" alt="Business Cards" loading="lazy"></a>
+          </div>
+      </div>
+      <div class="cat-block" id="napkin-section" data-title="Printed &lt;em&gt;Napkins&lt;/em&gt;">
+        <div class="cat-head reveal">
+          <h2>Printed <em>Napkins</em></h2>
+          <p>A touch of elegance in every fold.</p>
+        </div>
+          <div class="gallery">
+            <a href="/assets/img/Products/Napkin (1).jpeg" class="glightbox reveal-img" style="--d:0.00s" data-gallery="napkin" data-title="Napkins"><img src="/assets/img/Products/Napkin (1).jpeg" alt="Napkins" loading="lazy"></a>
+            <a href="/assets/img/Products/Napkin (2).jpeg" class="glightbox reveal-img" style="--d:0.07s" data-gallery="napkin" data-title="Napkins"><img src="/assets/img/Products/Napkin (2).jpeg" alt="Napkins" loading="lazy"></a>
+            <a href="/assets/img/Products/Napkin (3).jpeg" class="glightbox reveal-img" style="--d:0.14s" data-gallery="napkin" data-title="Napkins"><img src="/assets/img/Products/Napkin (3).jpeg" alt="Napkins" loading="lazy"></a>
+            <a href="/assets/img/Products/Napkin (5).jpeg" class="glightbox reveal-img" style="--d:0.21s" data-gallery="napkin" data-title="Napkins"><img src="/assets/img/Products/Napkin (5).jpeg" alt="Napkins" loading="lazy"></a>
+          </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="call-to-action" class="cta">
+      <span class="ring r1"></span><span class="ring r2"></span>
+      <div class="container">
+        <h2 class="reveal">Like what you <em>see?</em></h2>
+        <div class="reveal">
+          <p>Send us your logo and quantities. We'll help you pick the right packaging and get your brand on it.</p>
+          <div class="cta-actions">
+            <a class="btn btn-dark" href="https://wa.me/96890153777"><i class="bi bi-whatsapp"></i> WhatsApp us now</a>
+            <a class="btn btn-light" href="mailto:info@kenzoman.io"><i class="bi bi-envelope"></i> Email us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="https://wa.me/96890153777" class="scroll-top wa-float" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <footer id="footer" class="footer grain">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="lead">Your trusted partner in high-quality custom packaging. We help your brand stand out.</p>
+          <div class="social-links">
+            <a href="https://wa.me/96890153777" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.instagram.com/kenz_brandingfactory/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/shoukath-ali-22425a196/?originalSubdomain=om" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:info@kenzbranding.in" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+        <div>
+          <h6>Explore</h6>
+          <ul>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#portfolio">Portfolio</a></li>
+            <li><a href="/portfolio-details.html">All products</a></li>
+            <li><a href="/about.html">Our approach</a></li>
+          </ul>
+        </div>
+        <div>
+          <h6>Visit</h6>
+          <ul>
+            <li>Muscat, Ghala<br>Sultanate of Oman</li>
+            <li><a href="tel:+96890153777">+968 9015 3777</a></li>
+            <li><a href="mailto:info@kenzbranding.in">info@kenzbranding.in</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-word" aria-hidden="true">K<span>E</span>NZ</div>
+      <div class="footer-bottom">
+        <div>&copy; <span class="brand-word">KENZ BRANDING</span> &middot; All Rights Reserved</div>
+        <div>Designed by <a href="https://www.zwenie.in/" target="_blank" rel="noopener">Zwenie Tech</a> &middot; Template by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a></div>
       </div>
     </div>
   </footer>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-
-  <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-  <script>
-    // Function to get query parameters from URL
-    function getQueryParam(param) {
-      const urlParams = new URLSearchParams(window.location.search);
-      return urlParams.get(param);
-    }
-
-    function displayCategory() {
-      var category = getQueryParam("category"); // Get category from URL
-
-      // Hide all sections initially
-      document.querySelectorAll('.category-section > div').forEach(section => {
-        section.style.display = "none";
-      });
-
-      // Show the selected category section
-      if (category) {
-        var sectionToShow = document.getElementById(category + "-section");
-        if (sectionToShow) {
-          sectionToShow.style.display = "block";
-        }
-      }
-    }
-
-    // Call function after the page loads
-    window.onload = displayCategory;
-  </script>
-
+  <!-- Scripts -->
+  <script src="/assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="/assets/js/main.js"></script>
 </body>
 
 </html>
