@@ -533,3 +533,4 @@ body:has(.header-hidden) .chips-bar { top: 0; }
   .mega { left: auto; right: 0; transform: translateY(10px); }
   .has-mega:hover .mega, .has-mega:focus-within .mega { transform: none; }
 }
+.container > .services-grid:last-child { margin-bottom: 0; }
