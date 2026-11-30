@@ -17,7 +17,7 @@ A responsive website for **Kenz Branding**, a branding and promotional products 
 - Fraunces + Manrope (Google Fonts), Bootstrap Icons
 - GLightbox for product image galleries; scroll reveals, filtering and menus are hand-written in `assets/js/main.js`
 - Hosting: GitHub Pages with a custom domain
-- Based on a free template by [BootstrapMade](https://bootstrapmade.com/), customised for the client
+- Custom design and build by [Zwenie Tech](https://www.zwenie.in/)
 
 ## Running locally
 
